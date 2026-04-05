@@ -1,0 +1,69 @@
+/* .profile-card {
+  margin: auto;
+  margin-top: 50px;
+  display: flex;
+  width: 50%;
+  border-width: 3px;
+  border-color: black;
+} */
+
+mat-tab-group {
+  min-height: 400px;
+}
+
+.mat-mdc-tab-body-wrapper {
+  transition: height 0.3s ease;
+}
+.self-image {
+  background-image: url(../../../public/angry-cat.jpeg);
+  background-size: cover;
+}
+
+/* 
+.bio-info, .skills-info {
+  
+  padding: 10px;
+  border-radius: 8px;
+  text-align: justify; 
+  border-color: black; 
+  border-width: 3px; 
+  border-top: solid;
+  border-bottom: solid;
+  background-color: rgb(226, 43, 174);
+  font-size: 18px;
+} 
+
+*/
+
+
+.skills-container {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.skill-column {
+  flex: 1;
+  min-width: 200px;
+    border-right: 1px solid #ddd;
+  padding-right: 16px;
+}
+.skill-column:last-child {
+  border-right: none;
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 16px auto;
+  display: block;
+}
+.profile-card {
+  margin: 50px auto;
+  padding: 16px;
+  max-width: 800px;
+  width: 90%;
+}

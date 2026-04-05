@@ -1,0 +1,63 @@
+<mat-card class="profile-card" appearance="outlined">
+  <mat-card-header>
+    <div mat-card-avatar class="self-image"></div>
+    <mat-card-title>Hi, I'm Dwight! Welcome!</mat-card-title>
+    <mat-card-subtitle>Full-Stack Developer | Angular | .NET</mat-card-subtitle>
+  </mat-card-header>
+ <img src="angry-cat.jpeg" class="profile-image">
+  <mat-tab-group headerPosition="below">
+    <!-- BIO -->
+    <mat-tab label="Bio"> 
+      <mat-card-content class="bio-info">
+        <p>
+          Hi, I'm a software developer with a passion for developing innovative programs
+          that expedite the efficiency and effectiveness of organizational success. 
+          I have experience in various programming languages and frameworks, and 
+          I'm always eager to learn new technologies and improve my skills. In my free time, 
+          I enjoy contributing to open-source projects and exploring the latest trends in software development.
+        </p>
+    </mat-card-content>
+  </mat-tab>
+      <!-- Skills Tab -->
+  <mat-tab label="Skills">
+    <mat-card-content class="skills-container">
+      <div class="skill-column">
+        <h3>Programming Languages</h3>
+        <mat-list>
+          <mat-list-item *ngFor="let lang of skills.languages">
+            {{ lang }}
+          </mat-list-item>
+        </mat-list>
+      </div>
+      <!-- Tools & Technologies -->
+    <div class="skill-column">
+      <h3>Tools & Technologies</h3>
+      <mat-list>
+        <mat-list-item *ngFor="let tool of skills.tools">
+          {{ tool }}
+        </mat-list-item>
+      </mat-list>
+    </div>
+    <!-- Frameworks & Libraries -->
+    <div class="skill-column">
+      <h3>Frameworks & Libraries</h3>
+      <mat-list>
+        <mat-list-item *ngFor="let fw of skills.frameworks">
+          {{ fw }}
+        </mat-list-item>
+      </mat-list>
+    </div>
+
+  </mat-card-content>
+  </mat-tab>
+  <mat-tab label="Certifications & Education">
+    <mat-card-content>
+      <p>
+        Bachelor of Science in Computer Science from XYZ University. Certified in Full-Stack Web Development by ABC Institute. 
+        Completed various online courses on advanced JavaScript, Python programming, and cloud computing.
+      </p>
+    </mat-card-content>
+  </mat-tab>
+</mat-tab-group>
+
+</mat-card>

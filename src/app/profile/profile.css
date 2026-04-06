@@ -8,8 +8,9 @@
 } */
 
 mat-tab-group {
-  min-height: 400px;
+  min-height: 100px;
 }
+
 
 .mat-mdc-tab-body-wrapper {
   transition: height 0.3s ease;

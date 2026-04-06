@@ -14,8 +14,8 @@ import { NgForm } from '@angular/forms';
 })
 export class Profile {
   skills = {
-  languages: ['Java', 'Python', 'JavaScript', 'TypeScript'],
+  languages: ['Java', 'Python', 'C#', 'JavaScript', 'TypeScript'],
   tools: ['Git', 'Docker', 'AWS', 'MongoDB'],
-  frameworks: ['Angular', 'React', 'Node.js', 'Express']
+  frameworks: ['Angular', 'React', 'Node.js', 'Spring Boot']
 };
 }
